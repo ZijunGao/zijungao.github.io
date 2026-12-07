@@ -13,7 +13,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Zijun (Zizi) Gao</title>
-  <meta name="description" content="Zijun (Zizi) Gao — Assistant Professor at USC Marshall working on causal inference, adaptive experiment, and multiple testing." />
+  <meta name="description" content="Zijun (Zizi) Gao — Assistant Professor at USC Marshall working on causal inference, heterogeneous treatment effects, randomization inference, adaptive clinical trials, partial identification, selective inference, and multiple testing." />
 
   <style>
     :root {
@@ -341,7 +341,7 @@
       align-items: stretch;
       gap: 20px;
       width: max-content;
-      animation: news-marquee 32s linear infinite;
+      animation: news-marquee 71s linear infinite;
       will-change: transform;
       position: relative;
       z-index: 1;
@@ -365,9 +365,12 @@
       transform: rotate(-1deg);
     }
 
-    /* Repeat the same tilts in each five-card group. */
-    .news-postcard:nth-child(5n + 2),
-    .news-postcard:nth-child(5n + 4) {
+    /* Repeat the same tilts in each eleven-card group. */
+    .news-postcard:nth-child(11n + 2),
+    .news-postcard:nth-child(11n + 4),
+    .news-postcard:nth-child(11n + 6),
+    .news-postcard:nth-child(11n + 8),
+    .news-postcard:nth-child(11n + 10) {
       transform: rotate(1deg);
     }
 
@@ -489,8 +492,10 @@
             in the Statistical Lab at the University of Cambridge from 2022 to 2023.
           </p>
           <p>
-            My research focuses on <strong>causal inference</strong>, particularly
-            <strong>heterogeneous treatment effects</strong>.
+            My research focuses on <strong>causal inference</strong> and
+            <strong>statistical inference</strong>, including heterogeneous
+            treatment effects, randomization inference, adaptive clinical trials,
+            partial identification, selective inference, and multiple testing.
           </p>
           <div class="button-row">
             <a class="button" href="assets/CVZijunGao.pdf">CV</a>
@@ -547,7 +552,7 @@
             experiments and the multiplicity of subgroups.
           </p>
           <p>
-            I am also genuinely interested in the
+            I am also interested in the
             <strong>interplay between machine learning and causal inference</strong>:
             modern machine learning methods, such as neural networks and
             <strong>ML-assisted optimal transport</strong>, can help address
@@ -560,18 +565,24 @@
           <ul class="list">
             <li>
               <strong>Heterogeneous treatment effects</strong>:
-              Estimation and inference for heterogeneous treatment effects,
-              identification of benefiting subgroups.
+              Estimation, inference, and reliable selection of heterogeneous
+              treatment effect estimators; identification of benefiting subgroups.
             </li>
             <li>
-              <strong>Randomization inference</strong>:
-              Randomization tests in adaptive trials with selection, for multiple
-              subgroup hypotheses, with augmentation using model knowledge.
+              <strong>Randomization inference and adaptive trials</strong>:
+              Randomization inference for adaptive experiments and subgroup
+              effects, adaptive sample splitting, and multi-treatment experiment
+              design for winner selection and effect estimation.
             </li>
             <li>
               <strong>Partial identification</strong>:
               Partial identification using optimal transport handling covariates,
               complex outcomes, multiple treatment levels.
+            </li>
+            <li>
+              <strong>Selective inference and multiple testing</strong>:
+              Selective risk control, inference for winners, false discovery rate
+              control, and conformal novelty detection.
             </li>
           </ul>
         </div>
@@ -585,34 +596,58 @@
       <div class="news-slider">
         <div class="news-track">
           <article class="news-postcard">
-            <div class="news-date">September 2026</div>
+            <div class="news-date">November 2026</div>
             <div class="news-text">
-              Accepted to NeurIPS 2026:
-              <a href="https://neurips.cc/virtual/2026/poster/152254" target="_blank" rel="noopener noreferrer">Statistical Inference in Causal Partial Identification under Smooth Densities</a>.
+              New arXiv preprint: <a href="https://arxiv.org/abs/2611.32708" target="_blank" rel="noopener noreferrer">Contrastive Proxy Forests: Completeness-Preserving Proxy Learning from Multimodal Records</a>.
+            </div>
+          </article>
+
+          <article class="news-postcard">
+            <div class="news-date">November 2026</div>
+            <div class="news-text">
+              New arXiv preprint: <a href="https://arxiv.org/abs/2611.30031" target="_blank" rel="noopener noreferrer">Discovery-Targeted False Discovery Rate Control</a>.
+            </div>
+          </article>
+
+          <article class="news-postcard">
+            <div class="news-date">October 2026</div>
+            <div class="news-text">
+              New arXiv preprint: <a href="https://arxiv.org/abs/2610.30110" target="_blank" rel="noopener noreferrer">Technical Report: Causal ANOVA Applied to COMPAS</a>.
+            </div>
+          </article>
+
+          <article class="news-postcard">
+            <div class="news-date">October 2026</div>
+            <div class="news-text">
+              New preprint: <a href="https://arxiv.org/abs/2611.09934" target="_blank" rel="noopener noreferrer">Causal Discovery Bench: Can LLMs Autonomously Conduct Effective Experiments?</a>.
             </div>
           </article>
 
           <article class="news-postcard">
             <div class="news-date">September 2026</div>
             <div class="news-text">
-              Accepted to NeurIPS 2026:
-              <a href="https://neurips.cc/virtual/2026/poster/153856" target="_blank" rel="noopener noreferrer">Causal Survival Forests with Negative Controls</a>.
+              Accepted to NeurIPS 2026: <a href="https://neurips.cc/virtual/2026/poster/152254" target="_blank" rel="noopener noreferrer">Statistical Inference in Causal Partial Identification with Smooth Densities</a>.
+            </div>
+          </article>
+
+          <article class="news-postcard">
+            <div class="news-date">September 2026</div>
+            <div class="news-text">
+              Accepted to NeurIPS 2026: <a href="https://neurips.cc/virtual/2026/poster/153856" target="_blank" rel="noopener noreferrer">Causal Survival Forests with Negative Controls</a>.
             </div>
           </article>
 
           <article class="news-postcard">
             <div class="news-date">August 2026</div>
             <div class="news-text">
-              New arXiv preprint:
-              <a href="https://arxiv.org/abs/2608.30221" target="_blank" rel="noopener noreferrer">Cubic-Root Gaussian Approximation under Unrestricted Covariance</a>.
+              New arXiv preprint: <a href="https://arxiv.org/abs/2608.30221" target="_blank" rel="noopener noreferrer">Cubic-Root Gaussian Approximation under Unrestricted Covariance</a>.
             </div>
           </article>
 
           <article class="news-postcard">
             <div class="news-date">July 2026</div>
             <div class="news-text">
-              New arXiv preprint:
-              <a href="https://arxiv.org/abs/2607.18545" target="_blank" rel="noopener noreferrer">Flexible Inference for Winners with Conditional Validity</a>.
+              New arXiv preprint: <a href="https://arxiv.org/abs/2607.18545" target="_blank" rel="noopener noreferrer">Flexible Inference for Winners with Conditional Validity</a>.
             </div>
           </article>
 
@@ -623,37 +658,75 @@
             </div>
           </article>
 
-          <!-- Duplicate the five cards for a continuous loop. -->
+          <article class="news-postcard">
+            <div class="news-date">2026</div>
+            <div class="news-text">
+              Accepted by Statistical Science: <a href="https://arxiv.org/abs/2401.16651" target="_blank" rel="noopener noreferrer">A Constructive Approach to Selective Risk Control</a>.
+            </div>
+          </article>
+
+          <article class="news-postcard">
+            <div class="news-date">2026</div>
+            <div class="news-text">
+              Selected as a Top Reviewer for NeurIPS 2026!
+            </div>
+          </article>
+
+          <!-- Duplicate the eleven cards for a continuous loop. -->
 
           <article class="news-postcard" aria-hidden="true">
-            <div class="news-date">September 2026</div>
+            <div class="news-date">November 2026</div>
             <div class="news-text">
-              Accepted to NeurIPS 2026:
-              <a tabindex="-1" href="https://neurips.cc/virtual/2026/poster/152254" target="_blank" rel="noopener noreferrer">Statistical Inference in Causal Partial Identification under Smooth Densities</a>.
+              New arXiv preprint: <a tabindex="-1" href="https://arxiv.org/abs/2611.32708" target="_blank" rel="noopener noreferrer">Contrastive Proxy Forests: Completeness-Preserving Proxy Learning from Multimodal Records</a>.
+            </div>
+          </article>
+
+          <article class="news-postcard" aria-hidden="true">
+            <div class="news-date">November 2026</div>
+            <div class="news-text">
+              New arXiv preprint: <a tabindex="-1" href="https://arxiv.org/abs/2611.30031" target="_blank" rel="noopener noreferrer">Discovery-Targeted False Discovery Rate Control</a>.
+            </div>
+          </article>
+
+          <article class="news-postcard" aria-hidden="true">
+            <div class="news-date">October 2026</div>
+            <div class="news-text">
+              New arXiv preprint: <a tabindex="-1" href="https://arxiv.org/abs/2610.30110" target="_blank" rel="noopener noreferrer">Technical Report: Causal ANOVA Applied to COMPAS</a>.
+            </div>
+          </article>
+
+          <article class="news-postcard" aria-hidden="true">
+            <div class="news-date">October 2026</div>
+            <div class="news-text">
+              New preprint: <a tabindex="-1" href="https://arxiv.org/abs/2611.09934" target="_blank" rel="noopener noreferrer">Causal Discovery Bench: Can LLMs Autonomously Conduct Effective Experiments?</a>.
             </div>
           </article>
 
           <article class="news-postcard" aria-hidden="true">
             <div class="news-date">September 2026</div>
             <div class="news-text">
-              Accepted to NeurIPS 2026:
-              <a tabindex="-1" href="https://neurips.cc/virtual/2026/poster/153856" target="_blank" rel="noopener noreferrer">Causal Survival Forests with Negative Controls</a>.
+              Accepted to NeurIPS 2026: <a tabindex="-1" href="https://neurips.cc/virtual/2026/poster/152254" target="_blank" rel="noopener noreferrer">Statistical Inference in Causal Partial Identification with Smooth Densities</a>.
+            </div>
+          </article>
+
+          <article class="news-postcard" aria-hidden="true">
+            <div class="news-date">September 2026</div>
+            <div class="news-text">
+              Accepted to NeurIPS 2026: <a tabindex="-1" href="https://neurips.cc/virtual/2026/poster/153856" target="_blank" rel="noopener noreferrer">Causal Survival Forests with Negative Controls</a>.
             </div>
           </article>
 
           <article class="news-postcard" aria-hidden="true">
             <div class="news-date">August 2026</div>
             <div class="news-text">
-              New arXiv preprint:
-              <a tabindex="-1" href="https://arxiv.org/abs/2608.30221" target="_blank" rel="noopener noreferrer">Cubic-Root Gaussian Approximation under Unrestricted Covariance</a>.
+              New arXiv preprint: <a tabindex="-1" href="https://arxiv.org/abs/2608.30221" target="_blank" rel="noopener noreferrer">Cubic-Root Gaussian Approximation under Unrestricted Covariance</a>.
             </div>
           </article>
 
           <article class="news-postcard" aria-hidden="true">
             <div class="news-date">July 2026</div>
             <div class="news-text">
-              New arXiv preprint:
-              <a tabindex="-1" href="https://arxiv.org/abs/2607.18545" target="_blank" rel="noopener noreferrer">Flexible Inference for Winners with Conditional Validity</a>.
+              New arXiv preprint: <a tabindex="-1" href="https://arxiv.org/abs/2607.18545" target="_blank" rel="noopener noreferrer">Flexible Inference for Winners with Conditional Validity</a>.
             </div>
           </article>
 
@@ -661,6 +734,20 @@
             <div class="news-date">May 2026</div>
             <div class="news-text">
               Selected as a Gold Reviewer for ICML 2026!
+            </div>
+          </article>
+
+          <article class="news-postcard" aria-hidden="true">
+            <div class="news-date">2026</div>
+            <div class="news-text">
+              Accepted by Statistical Science: <a tabindex="-1" href="https://arxiv.org/abs/2401.16651" target="_blank" rel="noopener noreferrer">A Constructive Approach to Selective Risk Control</a>.
+            </div>
+          </article>
+
+          <article class="news-postcard" aria-hidden="true">
+            <div class="news-date">2026</div>
+            <div class="news-text">
+              Selected as a Top Reviewer for NeurIPS 2026!
             </div>
           </article>
         </div>
@@ -678,12 +765,12 @@
         </p>
         <p>
           <strong>Address:</strong>
-          3670 Trousdale Pkwy, Suite 307F, Los Angeles, CA 90089
+          BRI 307F, 3670 Trousdale Pkwy, Los Angeles, CA 90089
         </p>
       </div>
     </section>
 
-    <div class="footer container">Last updated in September 2026.</div>
+    <div class="footer container">Last updated in December 2026.</div>
   </main>
 </body>
 </html>
