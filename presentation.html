@@ -94,49 +94,116 @@
     .talks {
       padding: 12px 0 56px;
       display: grid;
-      gap: 18px;
+      gap: 36px;
+    }
+
+    .talk-year {
+      min-width: 0;
+    }
+
+    .year-heading {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      margin: 0 0 18px;
+      font-size: 1.4rem;
+      line-height: 1.2;
+      letter-spacing: -0.02em;
+    }
+
+    .year-heading::after {
+      content: "";
+      flex: 1;
+      height: 1px;
+      background: var(--line);
+    }
+
+    .talk-groups {
+      display: grid;
+      gap: 14px;
     }
 
     .talk-card {
       background: var(--paper);
       border: 1px solid var(--line);
-      border-radius: 30px;
-      padding: 28px 36px;
+      border-radius: 24px;
+      padding: 22px 26px;
       box-shadow: var(--shadow);
     }
 
+    .talk-venues {
+      list-style: none;
+      padding: 0;
+      margin: 16px 0 0;
+      display: grid;
+      gap: 12px;
+    }
+
+    .talk-venues li {
+      display: grid;
+      grid-template-columns: 120px minmax(0, 1fr);
+      align-items: baseline;
+      gap: 16px;
+    }
+
     .talk-date {
-      font-size: 0.95rem;
-      font-weight: 700;
+      font-size: 0.9rem;
+      font-weight: 650;
       color: var(--accent);
-      margin-bottom: 10px;
       letter-spacing: 0.01em;
+      font-variant-numeric: tabular-nums;
     }
 
     .talk-title {
-      font-size: 1.55rem;
+      margin: 0;
+      font-size: 1.25rem;
       font-weight: 700;
       line-height: 1.35;
-      margin-bottom: 10px;
+      letter-spacing: -0.015em;
+      overflow-wrap: anywhere;
     }
 
     .talk-place {
       color: #374151;
-      font-size: 1.02rem;
+      font-size: 0.95rem;
+      overflow-wrap: anywhere;
+    }
+
+    .talk-status {
+      display: inline-block;
+      margin-left: 7px;
+      padding: 2px 7px;
+      border-radius: 5px;
+      color: var(--accent);
+      background: #f0edf6;
+      font-size: 0.75rem;
+      font-weight: 500;
+      vertical-align: middle;
+    }
+
+    .footer {
+      padding: 0 0 36px;
+      color: var(--muted);
+      font-size: 0.95rem;
     }
 
     @media (max-width: 700px) {
       .nav-inner {
         align-items: flex-start;
+        flex-wrap: wrap;
       }
 
       .talk-card {
-        padding: 22px 22px;
-        border-radius: 24px;
+        padding: 22px 19px;
       }
 
       .talk-title {
         font-size: 1.2rem;
+      }
+
+      .talk-venues li {
+        grid-template-columns: 1fr;
+        gap: 2px;
       }
     }
   </style>
@@ -162,163 +229,377 @@
       <p class="subtitle">Selected talks and presentations.</p>
     </section>
 
-    <section class="talks">
-      <article class="talk-card">
-        <div class="talk-date">December 2025</div>
-        <div class="talk-title">Evaluation of Generative AI Models with Uncertainty Quantification</div>
-        <div class="talk-place">International Conference on Statistics and Data Science (ICSDS)</div>
-      </article>
+    <section class="talks" aria-label="Selected presentations">
+      <section class="talk-year" aria-labelledby="year-2027">
+        <h2 class="year-heading" id="year-2027">2027</h2>
+        <div class="talk-groups">
+          <article class="talk-card">
+            <h3 class="talk-title">Biostatistics Seminar</h3>
+            <ul class="talk-venues">
+              <li>
+                <span class="talk-date">May</span>
+                <div class="talk-place"><span class="venue-name">University of California San Diego</span> <span class="talk-status">Scheduled</span></div>
+              </li>
+            </ul>
+          </article>
 
-      <article class="talk-card">
-        <div class="talk-date">December 2025</div>
-        <div class="talk-title">Towards the Power of Randomization Tests</div>
-        <div class="talk-place">International Joint Conference on Computational and Methodological Statistics (CMStatistics)</div>
-      </article>
+          <article class="talk-card">
+            <h3 class="talk-title">Randomization Inference for Sequential Experiments</h3>
+            <ul class="talk-venues">
+              <li>
+                <span class="talk-date">February 10</span>
+                <div class="talk-place"><span class="venue-name">American Causal Inference Conference (ACIC) · Pittsburgh, Pennsylvania</span> <span class="talk-status">Accepted · Oral presentation</span></div>
+              </li>
+            </ul>
+          </article>
+        </div>
+      </section>
 
-      <article class="talk-card">
-        <div class="talk-date">November 2025</div>
-        <div class="talk-title">Causal ANOVA</div>
-        <div class="talk-place">Online Causal Inference Seminar (OCIS)</div>
-      </article>
+      <section class="talk-year" aria-labelledby="year-2026">
+        <h2 class="year-heading" id="year-2026">2026</h2>
+        <div class="talk-groups">
+          <article class="talk-card">
+            <h3 class="talk-title">Randomization Inference for Sequential Experiments</h3>
+            <ul class="talk-venues">
+              <li>
+                <span class="talk-date">December 18</span>
+                <div class="talk-place"><span class="venue-name">International Conference on Statistics and Data Science (ICSDS) · Split, Croatia</span> <span class="talk-status">Scheduled</span></div>
+              </li>
+            </ul>
+          </article>
 
-      <article class="talk-card">
-        <div class="talk-date">October 2025</div>
-        <div class="talk-title">Inference for Adaptive Trials</div>
-        <div class="talk-place">INFORMS</div>
-      </article>
+          <article class="talk-card">
+            <h3 class="talk-title">Biostatistics Seminar</h3>
+            <ul class="talk-venues">
+              <li>
+                <span class="talk-date">December 11</span>
+                <div class="talk-place"><span class="venue-name">Université Paris-Est Créteil, France · Host: Tat-Thang Vo</span> <span class="talk-status">Scheduled</span></div>
+              </li>
+            </ul>
+          </article>
 
-      <article class="talk-card">
-        <div class="talk-date">August 2025</div>
-        <div class="talk-title">Adaptive Storey’s Null Proportion Estimator</div>
-        <div class="talk-place">International Conference on Multiple Comparison Procedures (MCP)</div>
-      </article>
+          <article class="talk-card">
+            <h3 class="talk-title">MUSE: Multi-Treatment Experiment Design for Winner Selection and Effect Estimation</h3>
+            <ul class="talk-venues">
+              <li>
+                <span class="talk-date">November</span>
+                <div class="talk-place"><span class="venue-name">INFORMS Annual Meeting · San Francisco, California</span></div>
+              </li>
+            </ul>
+          </article>
 
-      <article class="talk-card">
-        <div class="talk-date">June–July 2025</div>
-        <div class="talk-title">Adaptive Sample Splitting for Randomization Tests</div>
-        <div class="talk-place">HKUST / ICSA / PCIC / Tsinghua University / JCSDS</div>
-      </article>
+          <article class="talk-card">
+            <h3 class="talk-title">Causal Partial Identification via Optimal Transport</h3>
+            <ul class="talk-venues">
+              <li>
+                <span class="talk-date">September 2</span>
+                <div class="talk-place"><span class="venue-name">Causal Inference Seminar · School of Mathematics and Statistics, Beijing Technology and Business University</span></div>
+              </li>
+              <li>
+                <span class="talk-date">July 18</span>
+                <div class="talk-place"><span class="venue-name">Pacific Causal Inference Conference (PCIC) · Tianjin, China</span></div>
+              </li>
+              <li>
+                <span class="talk-date">July 13</span>
+                <div class="talk-place"><span class="venue-name">Joint Conference on Statistics and Data Science (JCSDS) · Guiyang, China</span></div>
+              </li>
+              <li>
+                <span class="talk-date">June 22</span>
+                <div class="talk-place"><span class="venue-name">International Symposium on Nonparametric Statistics (ISNPS) · Thessaloniki, Greece</span></div>
+              </li>
+            </ul>
+          </article>
 
-      <article class="talk-card">
-        <div class="talk-date">May 2025</div>
-        <div class="talk-title">Trustworthy Assessment of Heterogeneous Treatment Effect Estimator via Analysis of Relative Error</div>
-        <div class="talk-place">American Causal Inference Conference (ACIC)</div>
-      </article>
+          <article class="talk-card">
+            <h3 class="talk-title">Towards the Most Powerful Randomization Tests</h3>
+            <ul class="talk-venues">
+              <li>
+                <span class="talk-date">May 13</span>
+                <div class="talk-place"><span class="venue-name">American Causal Inference Conference (ACIC) · Salt Lake City, Utah</span></div>
+              </li>
+            </ul>
+          </article>
+        </div>
+      </section>
 
-      <article class="talk-card">
-        <div class="talk-date">April 2025</div>
-        <div class="talk-title">Conditional Randomization Test for Subgroup based on Continuous Biomarkers</div>
-        <div class="talk-place">European Causal Inference Meeting (EuroCIM)</div>
-      </article>
+      <section class="talk-year" aria-labelledby="year-2025">
+        <h2 class="year-heading" id="year-2025">2025</h2>
+        <div class="talk-groups">
+          <article class="talk-card">
+            <h3 class="talk-title">Evaluation of Generative AI Models with Uncertainty Quantification</h3>
+            <ul class="talk-venues">
+              <li>
+                <span class="talk-date">December</span>
+                <div class="talk-place"><span class="venue-name">International Conference on Statistics and Data Science (ICSDS)</span></div>
+              </li>
+            </ul>
+          </article>
 
-      <article class="talk-card">
-        <div class="talk-date">March 2025</div>
-        <div class="talk-title">Randomization Test for Enrichment Trials</div>
-        <div class="talk-place">Biostatistics Department Seminar at University of Southern California</div>
-      </article>
+          <article class="talk-card">
+            <h3 class="talk-title">Towards the Power of Randomization Tests</h3>
+            <ul class="talk-venues">
+              <li>
+                <span class="talk-date">December</span>
+                <div class="talk-place"><span class="venue-name">International Joint Conference on Computational and Methodological Statistics (CMStatistics)</span></div>
+              </li>
+            </ul>
+          </article>
 
-      <article class="talk-card">
-        <div class="talk-date">December 2024</div>
-        <div class="talk-title">Bridging Multiple Worlds: Multi-marginal Optimal Transport for Causal Partial-identification Problem</div>
-        <div class="talk-place">International Conference on Statistics and Data Science (ICSDS)</div>
-      </article>
+          <article class="talk-card">
+            <h3 class="talk-title">Causal ANOVA</h3>
+            <ul class="talk-venues">
+              <li>
+                <span class="talk-date">November</span>
+                <div class="talk-place"><span class="venue-name">Online Causal Inference Seminar (OCIS)</span></div>
+              </li>
+            </ul>
+          </article>
 
-      <article class="talk-card">
-        <div class="talk-date">November 2024</div>
-        <div class="talk-title">Selective Randomization Inference for Adaptive Experiments</div>
-        <div class="talk-place">Statistics Department Seminar at University of California, Riverside</div>
-      </article>
+          <article class="talk-card">
+            <h3 class="talk-title">Inference for Adaptive Trials</h3>
+            <ul class="talk-venues">
+              <li>
+                <span class="talk-date">October</span>
+                <div class="talk-place"><span class="venue-name">INFORMS</span></div>
+              </li>
+            </ul>
+          </article>
 
-      <article class="talk-card">
-        <div class="talk-date">July 2024</div>
-        <div class="talk-title">Adaptive Storey’s Null Proportion Estimator</div>
-        <div class="talk-place">Joint Conference on Statistics and Data Science (JCSDS)</div>
-      </article>
+          <article class="talk-card">
+            <h3 class="talk-title">Adaptive Storey’s Null Proportion Estimator</h3>
+            <ul class="talk-venues">
+              <li>
+                <span class="talk-date">August</span>
+                <div class="talk-place"><span class="venue-name">International Conference on Multiple Comparison Procedures (MCP)</span></div>
+              </li>
+            </ul>
+          </article>
 
-      <article class="talk-card">
-        <div class="talk-date">July 2024</div>
-        <div class="talk-title">Selective Randomization Inference for Adaptive Experiments</div>
-        <div class="talk-place">International Conference on Frontiers of Data Science</div>
-      </article>
+          <article class="talk-card">
+            <h3 class="talk-title">Adaptive Sample Splitting for Randomization Tests</h3>
+            <ul class="talk-venues">
+              <li>
+                <span class="talk-date">June–July</span>
+                <div class="talk-place"><span class="venue-name">Statistics Department Seminars at Hong Kong University of Science and Technology (HKUST) and Tsinghua University; ICSA / PCIC / JCSDS</span></div>
+              </li>
+            </ul>
+          </article>
 
-      <article class="talk-card">
-        <div class="talk-date">June 2024</div>
-        <div class="talk-title">A Constructive Approach to Selective Risk Control</div>
-        <div class="talk-place">International Chinese Statistical Association Annual Meeting (ICSA)</div>
-      </article>
+          <article class="talk-card">
+            <h3 class="talk-title">Trustworthy Assessment of Heterogeneous Treatment Effect Estimator via Analysis of Relative Error</h3>
+            <ul class="talk-venues">
+              <li>
+                <span class="talk-date">May</span>
+                <div class="talk-place"><span class="venue-name">American Causal Inference Conference (ACIC)</span></div>
+              </li>
+            </ul>
+          </article>
 
-      <article class="talk-card">
-        <div class="talk-date">May 2024</div>
-        <div class="talk-title">Estimating Heterogeneous Treatment Effects for General Responses</div>
-        <div class="talk-place">American Causal Inference Conference (ACIC)</div>
-      </article>
+          <article class="talk-card">
+            <h3 class="talk-title">Conditional Randomization Test for Subgroup based on Continuous Biomarkers</h3>
+            <ul class="talk-venues">
+              <li>
+                <span class="talk-date">April</span>
+                <div class="talk-place"><span class="venue-name">European Causal Inference Meeting (EuroCIM)</span></div>
+              </li>
+            </ul>
+          </article>
 
-      <article class="talk-card">
-        <div class="talk-date">April 2024</div>
-        <div class="talk-title">Enrichment Clinical Trials</div>
-        <div class="talk-place">Epstein Institute Seminar at University of Southern California</div>
-      </article>
+          <article class="talk-card">
+            <h3 class="talk-title">Randomization Test for Enrichment Trials</h3>
+            <ul class="talk-venues">
+              <li>
+                <span class="talk-date">March</span>
+                <div class="talk-place"><span class="venue-name">Biostatistics Department Seminar at University of Southern California</span></div>
+              </li>
+            </ul>
+          </article>
+        </div>
+      </section>
 
-      <article class="talk-card">
-        <div class="talk-date">February 2024</div>
-        <div class="talk-title">Selective Randomization Inference for Adaptive Experiments</div>
-        <div class="talk-place">Biostatistics Department Seminar at Columbia University</div>
-      </article>
+      <section class="talk-year" aria-labelledby="year-2024">
+        <h2 class="year-heading" id="year-2024">2024</h2>
+        <div class="talk-groups">
+          <article class="talk-card">
+            <h3 class="talk-title">Bridging Multiple Worlds: Multi-marginal Optimal Transport for Causal Partial-identification Problem</h3>
+            <ul class="talk-venues">
+              <li>
+                <span class="talk-date">December</span>
+                <div class="talk-place"><span class="venue-name">International Conference on Statistics and Data Science (ICSDS)</span></div>
+              </li>
+            </ul>
+          </article>
 
-      <article class="talk-card">
-        <div class="talk-date">January 2024</div>
-        <div class="talk-title">A Constructive Approach to Selective Risk Control</div>
-        <div class="talk-place">International Seminar on Selective Inference</div>
-      </article>
+          <article class="talk-card">
+            <h3 class="talk-title">Selective Randomization Inference for Adaptive Experiments</h3>
+            <ul class="talk-venues">
+              <li>
+                <span class="talk-date">November</span>
+                <div class="talk-place"><span class="venue-name">Statistics Department Seminar at University of California, Riverside</span></div>
+              </li>
+              <li>
+                <span class="talk-date">July</span>
+                <div class="talk-place"><span class="venue-name">International Conference on Frontiers of Data Science</span></div>
+              </li>
+              <li>
+                <span class="talk-date">February</span>
+                <div class="talk-place"><span class="venue-name">Biostatistics Department Seminar at Columbia University</span></div>
+              </li>
+            </ul>
+          </article>
 
-      <article class="talk-card">
-        <div class="talk-date">May 2023</div>
-        <div class="talk-title">Assessment of Heterogeneous Treatment Effect Estimation Accuracy via Matching</div>
-        <div class="talk-place">American Causal Inference Conference (ACIC)</div>
-      </article>
+          <article class="talk-card">
+            <h3 class="talk-title">Adaptive Storey’s Null Proportion Estimator</h3>
+            <ul class="talk-venues">
+              <li>
+                <span class="talk-date">July</span>
+                <div class="talk-place"><span class="venue-name">Joint Conference on Statistics and Data Science (JCSDS)</span></div>
+              </li>
+            </ul>
+          </article>
 
-      <article class="talk-card">
-        <div class="talk-date">May 2023</div>
-        <div class="talk-title">PathGPS: Genotype-Phenotype Analysis through Summary Statistics</div>
-        <div class="talk-place">Mendelian Randomization Workshop at the University of Bristol</div>
-      </article>
+          <article class="talk-card">
+            <h3 class="talk-title">A Constructive Approach to Selective Risk Control</h3>
+            <ul class="talk-venues">
+              <li>
+                <span class="talk-date">June</span>
+                <div class="talk-place"><span class="venue-name">International Chinese Statistical Association Annual Meeting (ICSA)</span></div>
+              </li>
+              <li>
+                <span class="talk-date">January</span>
+                <div class="talk-place"><span class="venue-name">International Seminar on Selective Inference</span></div>
+              </li>
+            </ul>
+          </article>
 
-      <article class="talk-card">
-        <div class="talk-date">April 2023</div>
-        <div class="talk-title">Estimating Heterogeneous Treatment Effects for General Responses</div>
-        <div class="talk-place">European Causal Inference Meeting (EuroCIM)</div>
-      </article>
+          <article class="talk-card">
+            <h3 class="talk-title">Estimating Heterogeneous Treatment Effects for General Responses</h3>
+            <ul class="talk-venues">
+              <li>
+                <span class="talk-date">May</span>
+                <div class="talk-place"><span class="venue-name">American Causal Inference Conference (ACIC)</span></div>
+              </li>
+            </ul>
+          </article>
 
-      <article class="talk-card">
-        <div class="talk-date">August 2022</div>
-        <div class="talk-title">LinCDE: Conditional Density Estimation via Lindsey’s Method</div>
-        <div class="talk-place">Joint Statistical Meetings (JSM)</div>
-      </article>
+          <article class="talk-card">
+            <h3 class="talk-title">Enrichment Clinical Trials</h3>
+            <ul class="talk-venues">
+              <li>
+                <span class="talk-date">March</span>
+                <div class="talk-place"><span class="venue-name">Epstein Institute Seminar at University of Southern California</span></div>
+              </li>
+            </ul>
+          </article>
+        </div>
+      </section>
 
-      <article class="talk-card">
-        <div class="talk-date">November 2021</div>
-        <div class="talk-title">LinCDE: Conditional Density Estimation via Lindsey’s Method</div>
-        <div class="talk-place">Industrial Affiliates Annual Conference</div>
-      </article>
+      <section class="talk-year" aria-labelledby="year-2023">
+        <h2 class="year-heading" id="year-2023">2023</h2>
+        <div class="talk-groups">
+          <article class="talk-card">
+            <h3 class="talk-title">Assessment of Heterogeneous Treatment Effect Estimation Accuracy via Matching</h3>
+            <ul class="talk-venues">
+              <li>
+                <span class="talk-date">May</span>
+                <div class="talk-place"><span class="venue-name">American Causal Inference Conference (ACIC)</span></div>
+              </li>
+            </ul>
+          </article>
 
-      <article class="talk-card">
-        <div class="talk-date">December 2020</div>
-        <div class="talk-title">Minimax Optimal Nonparametric Estimation of Heterogeneous Treatment Effects</div>
-        <div class="talk-place">Conference on Neural Information Processing Systems (NeurIPS)</div>
-      </article>
+          <article class="talk-card">
+            <h3 class="talk-title">PathGPS: Genotype-Phenotype Analysis through Summary Statistics</h3>
+            <ul class="talk-venues">
+              <li>
+                <span class="talk-date">May</span>
+                <div class="talk-place"><span class="venue-name">Mendelian Randomization Workshop at the University of Bristol</span></div>
+              </li>
+            </ul>
+          </article>
 
-      <article class="talk-card">
-        <div class="talk-date">December 2019</div>
-        <div class="talk-title">Batched Multi-armed Bandits Problem</div>
-        <div class="talk-place">Conference on Neural Information Processing Systems (NeurIPS)</div>
-      </article>
+          <article class="talk-card">
+            <h3 class="talk-title">Estimating Heterogeneous Treatment Effects for General Responses</h3>
+            <ul class="talk-venues">
+              <li>
+                <span class="talk-date">April</span>
+                <div class="talk-place"><span class="venue-name">European Causal Inference Meeting (EuroCIM)</span></div>
+              </li>
+            </ul>
+          </article>
+        </div>
+      </section>
 
-      <article class="talk-card">
-        <div class="talk-date">November 2019</div>
-        <div class="talk-title">Assessment of Heterogeneous Treatment Effect Estimation Accuracy via Matching</div>
-        <div class="talk-place">Industrial Affiliates Annual Conference</div>
-      </article>
+      <section class="talk-year" aria-labelledby="year-2022">
+        <h2 class="year-heading" id="year-2022">2022</h2>
+        <div class="talk-groups">
+          <article class="talk-card">
+            <h3 class="talk-title">LinCDE: Conditional Density Estimation via Lindsey’s Method</h3>
+            <ul class="talk-venues">
+              <li>
+                <span class="talk-date">August</span>
+                <div class="talk-place"><span class="venue-name">Joint Statistical Meetings (JSM)</span></div>
+              </li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section class="talk-year" aria-labelledby="year-2021">
+        <h2 class="year-heading" id="year-2021">2021</h2>
+        <div class="talk-groups">
+          <article class="talk-card">
+            <h3 class="talk-title">LinCDE: Conditional Density Estimation via Lindsey’s Method</h3>
+            <ul class="talk-venues">
+              <li>
+                <span class="talk-date">November</span>
+                <div class="talk-place"><span class="venue-name">Industrial Affiliates Annual Conference</span></div>
+              </li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section class="talk-year" aria-labelledby="year-2020">
+        <h2 class="year-heading" id="year-2020">2020</h2>
+        <div class="talk-groups">
+          <article class="talk-card">
+            <h3 class="talk-title">Minimax Optimal Nonparametric Estimation of Heterogeneous Treatment Effects</h3>
+            <ul class="talk-venues">
+              <li>
+                <span class="talk-date">December</span>
+                <div class="talk-place"><span class="venue-name">Conference on Neural Information Processing Systems (NeurIPS)</span></div>
+              </li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section class="talk-year" aria-labelledby="year-2019">
+        <h2 class="year-heading" id="year-2019">2019</h2>
+        <div class="talk-groups">
+          <article class="talk-card">
+            <h3 class="talk-title">Batched Multi-armed Bandits Problem</h3>
+            <ul class="talk-venues">
+              <li>
+                <span class="talk-date">December</span>
+                <div class="talk-place"><span class="venue-name">Conference on Neural Information Processing Systems (NeurIPS)</span></div>
+              </li>
+            </ul>
+          </article>
+
+          <article class="talk-card">
+            <h3 class="talk-title">Assessment of Heterogeneous Treatment Effect Estimation Accuracy via Matching</h3>
+            <ul class="talk-venues">
+              <li>
+                <span class="talk-date">November</span>
+                <div class="talk-place"><span class="venue-name">Industrial Affiliates Annual Conference</span></div>
+              </li>
+            </ul>
+          </article>
+        </div>
+      </section>
     </section>
+    <div class="footer">Last updated in December 2026.</div>
   </main>
 </body>
 </html>
